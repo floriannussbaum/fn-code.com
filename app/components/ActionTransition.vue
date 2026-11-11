@@ -111,6 +111,14 @@ async function videoSync(callback: () => void): Promise<void> {
   const currentVideo = document.querySelectorAll('video')?.[0]
   const currentVideoTime = currentVideo?.currentTime ?? 0
   callback()
+
+  const isPlaying =
+    currentVideoTime > 0 &&
+    !currentVideo?.paused &&
+    !currentVideo?.ended &&
+    currentVideo!.readyState > 2
+  if (!isPlaying) return
+
   const snapshotVideo = document.querySelectorAll('video')?.[0]
   if (!currentVideo || !snapshotVideo) return
   await snapshotVideo.play()

@@ -1,7 +1,7 @@
 <template>
   <a
-    :href="switchLocalePath($t('lang.invert') as 'en' | 'de')"
-    :hreflang="$t('lang.invert')"
+    :href="target.path"
+    :hreflang="target.locale"
     rel="alternate"
     :aria-label="$t('ariaLabel.nav.action.language')"
     class="page-header-button"
@@ -12,10 +12,20 @@
 </template>
 
 <script setup lang="ts">
-import { inject } from 'vue'
+import { computed, inject } from 'vue'
 import { LanguageIcon } from '@heroicons/vue/24/outline'
 import type { ActionType } from '~/components/ActionTransition.vue'
 
-const switchLocalePath = useSwitchLocalePath()
 const action = inject<(type: ActionType) => void>('action', () => {})
+
+const { locale } = useI18n()
+const switchLocalePath = useSwitchLocalePath()
+
+const target = computed(() => {
+  const localeCode = locale.value === 'de' ? 'en' : 'de'
+  return {
+    locale: localeCode,
+    path: switchLocalePath(localeCode).replace(/#.*$/, ''),
+  }
+})
 </script>

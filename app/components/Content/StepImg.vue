@@ -82,7 +82,7 @@ function initScrollRange(): void {
   // Animation start
   animationStart.value = fullyVisibleStart - startOffset
 
-  // Animation End
+  // Animation end
   const naturalDistance = Math.max(
     1,
     viewportHeight - elementHeight + startOffset * 2,

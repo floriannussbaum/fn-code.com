@@ -25,7 +25,7 @@
     },
     "projects": {
       "team-escalate": "Ein echtes Herzensprojekt von mir, das ich seit 2013 betreue. Team Escalate ist ein Sportverein für Parkour, Freerunning und Tricking in Halle (Saale). Ich habe die Website von Grund auf neu gestaltet und entwickelt, um sie moderner, benutzerfreundlicher und ansprechender zu gestalten.",
-      "btc-dashboard": "Ein persönliches Dashboard zur Echtzeit-Analyse von Bitcoin-Marktdaten über verschiedene APIs. Das Projekt wurde zum Großteil mittels KI entwickelt, um in diesem Bereich mehr praktische Erfahrung zu sammeln. Das Tool visualisiert wichtige Kennzahlen wie die Marktkapitalisierung und berechnet den Portfolio-Wert dynamisch aus einer JSON-Transaktionsdatei.",
+      "btc-dashboard": "Ein Dashboard zur Echtzeit-Analyse von Bitcoin-Marktdaten über verschiedene APIs. Das Projekt wurde zum Großteil mittels KI entwickelt, um in diesem Bereich mehr praktische Erfahrung zu sammeln. Das Tool visualisiert wichtige Kennzahlen wie die Marktkapitalisierung und berechnet den Portfolio-Wert dynamisch aus einer JSON-Transaktionsdatei.",
       "sound-of-code": "Ein experimentelles Projekt, das ich entwickelt habe, um die Möglichkeit zu erkunden, Code in Klang umzuwandeln. Es nutzt die Web Audio API, um Code-Snippets in Echtzeit in Klang zu übersetzen.",
       "frendies-ug": "Ein code Überbleibsel aus einer damaligen Selbstständigkeit, die ich 2014 betrieben habe. Obwohl das Projekt nicht weiterentwickelt wird, war es eine wertvolle Erfahrung in der Entwicklung moderner Webtechnologien mit WebGL. Es bietet eine interaktive 3D-Erfahrung, die es Benutzern ermöglicht, mit Elementen zu interagieren."
     },

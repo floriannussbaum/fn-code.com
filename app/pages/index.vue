@@ -98,7 +98,6 @@
             <TemplateContent title="Bitcoin Dashboard">
               {{ t('content.projects.btc-dashboard') }}
               <template #badges>
-                <ElementBadge>Angular</ElementBadge>
                 <ElementBadge>JavaScript</ElementBadge>
                 <ElementBadge>HTML</ElementBadge>
                 <ElementBadge>CSS</ElementBadge>

@@ -1,8 +1,8 @@
 <template>
   <section class="bg-surface-primary">
     <div class="page-container page-space py-20">
-      <div class="prose" lang="de">
-        <h1>Datenschutzerklärung</h1>
+      <div class="prose break-words" lang="de">
+        <h1 class="hyphens-auto">Datenschutzerklärung</h1>
         <h2>1. Datenschutz auf einen Blick</h2>
         <h3>Allgemeine Hinweise</h3>
         <p>

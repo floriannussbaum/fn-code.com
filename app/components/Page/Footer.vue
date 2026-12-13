@@ -15,7 +15,7 @@
 
       <hr class="border-button" />
 
-      <div class="flex justify-between">
+      <div class="flex flex-wrap justify-between gap-x-6 gap-y-2">
         <span>© {{ new Date().getFullYear() }} Florian Nußbaum</span>
         <div class="flex gap-6">
           <NuxtLink
